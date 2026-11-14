@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Kevin Park
 
-<!--
-**kevinpark138/kevinpark138** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial & Systems Engineering student at Kennesaw State University (B.S. expected May 2028), with an A.S. in Engineering from Georgia State University Perimeter College.
 
-Here are some ideas to get you started:
+I'm interested in supply chain, operations, and process improvement, and I like using data to figure out where a process is losing time or money.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[Retail Sales Dashboard](https://github.com/kevinpark138/retail-sales-sample-dashboard)**: Power BI, Power Query, DAX, and SQL analysis of a 13,000-row retail sales sample.
+- **Inventory Policy Simulator** (in progress): Python simulation comparing reorder points and safety stock levels.
+
+## Tools
+
+Excel, Power BI, Power Query, DAX, SQL/MySQL, Python, MATLAB, Mathematica, Autodesk Inventor
+
+## Contact
+
+LinkedIn: [linkedin.com/in/geonu-park-a0b21427b](https://www.linkedin.com/in/geonu-park-a0b21427b)
