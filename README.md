@@ -7,7 +7,7 @@ I'm interested in supply chain, operations, and process improvement, and I like 
 ## Projects
 
 - **[Retail Sales Dashboard](https://github.com/kevinpark138/retail-sales-sample-dashboard)**: Power BI, Power Query, DAX, and SQL analysis of a 13,000-row retail sales sample.
-- **Inventory Policy Simulator** (in progress): Python simulation comparing reorder points and safety stock levels.
+- **Inventory Policy Simulator**: Python simulation comparing reorder points and safety stock levels.
 
 ## Tools
 
