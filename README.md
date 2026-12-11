@@ -15,4 +15,4 @@ Excel, Power BI, Power Query, DAX, SQL/MySQL, Python (pandas, NumPy, Matplotlib)
 
 ## Contact
 
-LinkedIn: [linkedin.com/in/geonu-park-a0b21427b](https://www.linkedin.com/in/geonu-park-a0b21427b)
+LinkedIn: [linkedin.com/in/kevin-park-a0b21427b](https://www.linkedin.com/in/kevin-park-a0b21427b)
