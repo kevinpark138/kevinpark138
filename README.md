@@ -1,6 +1,6 @@
 # Hi, I'm Kevin Park
 
-Industrial & Systems Engineering student at Kennesaw State University (B.S. expected May 2028), with an A.S. in Engineering from Georgia State University Perimeter College.
+Industrial & Systems Engineering student at Kennesaw State University (B.S. expected May 2028) with a minor in Data Science and Analytics, and an A.S. in Engineering from Georgia State University Perimeter College.
 
 I'm interested in supply chain, operations, and process improvement, and I like using data to figure out where a process is losing time or money.
 
